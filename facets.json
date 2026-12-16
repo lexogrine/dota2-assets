@@ -830,10 +830,7 @@
       "color": "Green",
       "gradient_id": 0,
       "title": "Krill Eater",
-      "description": "Tidehunter grows larger and gains extra bonuses per level.",
-      "abilities": [
-        "tidehunter_krill_eater"
-      ]
+      "description": "Tidehunter grows larger and gains extra bonuses per level."
     }
   ],
   "npc_dota_hero_witch_doctor": [
@@ -1455,8 +1452,8 @@
       "icon": "mana",
       "color": "Blue",
       "gradient_id": 1,
-      "title": "Chronoptic Nourishment",
-      "description": "Leshrac's attacks restore mana.",
+      "title": "",
+      "description": "",
       "abilities": [
         "leshrac_chronoptic_nourishment"
       ]
@@ -1468,8 +1465,8 @@
       "icon": "nuke",
       "color": "Purple",
       "gradient_id": 0,
-      "title": "Misanthropy",
-      "description": "Diabolic Edict explosion rate increased but it no longer damages buildings."
+      "title": "",
+      "description": ""
     }
   ],
   "npc_dota_hero_furion": [
@@ -1529,7 +1526,7 @@
       "color": "Yellow",
       "gradient_id": 3,
       "title": "Rage",
-      "description": "Lifestealer can cast Rage, becoming Debuff Immune and increasing magic resistance.",
+      "description": "Launch into a maddened rage, becoming Debuff Immune, increasing magic resistance and gaining movement speed.\n\nDISPEL TYPE: Basic Dispel",
       "abilities": [
         "life_stealer_rage"
       ]
@@ -1542,7 +1539,7 @@
       "color": "Red",
       "gradient_id": 0,
       "title": "Unfettered",
-      "description": "Lifestealer can cast Unfettered to dispel himself and become more resilient. Can cast while stunned.",
+      "description": "Descend into a violent fury, gaining increased status and magic resistance. Applies a dispel and can be cast while disabled.\n\nDISPEL TYPE: Strong Dispel",
       "abilities": [
         "life_stealer_unfettered"
       ]
@@ -1554,8 +1551,8 @@
       "icon": "full_heart",
       "color": "Gray",
       "gradient_id": 0,
-      "title": "Fleshfeast",
-      "description": "Feast's max HP per hero kill is increased. Open Wounds' cooldown is refreshed if a unit dies while afflicted by Open Wounds."
+      "title": "",
+      "description": ""
     },
     {
       "id": 4,
@@ -1564,8 +1561,8 @@
       "icon": "area_of_effect",
       "color": "Red",
       "gradient_id": 0,
-      "title": "Gorestorm",
-      "description": "Consuming a creep with Infest drenches enemies in blood which deals damage over time based on the host's remaining health. Infest can be used on Ancient creeps."
+      "title": "",
+      "description": ""
     }
   ],
   "npc_dota_hero_dark_seer": [
@@ -2867,7 +2864,7 @@
       "color": "Gray",
       "gradient_id": 3,
       "title": "Horsepower",
-      "description": "Centaur Warrunner gains 30% of his strength as bonus movement speed.\n\n This Movement speed bonus does not stack with bonuses from boots.",
+      "description": "Centaur Warrunner gains 40% of his strength as bonus movement speed.\n\n This Movement speed bonus does not stack with bonuses from boots.",
       "abilities": [
         "centaur_horsepower"
       ]
@@ -3212,7 +3209,7 @@
       "color": "Red",
       "gradient_id": 2,
       "title": "Dying Light",
-      "description": "Phoenix deals 4% of its missing health as magic damage to all enemies in a 400 radius every second.",
+      "description": "Phoenix deals 3.5% of its missing health as magic damage to all enemies in a 400 radius every second.",
       "abilities": [
         "phoenix_dying_light"
       ]
@@ -3886,5 +3883,6 @@
       "title": "Musical pilgrimage",
       "description": "This facet doesn't do anything. Largo just arrived from the island of Velu'Mar..."
     }
-  ]
+  ],
+  "npc_dota_hero_bex": []
 }
